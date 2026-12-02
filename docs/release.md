@@ -25,6 +25,7 @@ Record the exact validation results here before tagging `1.0.0`.
 Notes:
 - A local `initialize` request against the HTTP runner succeeded on 2026-03-22 using the documented `X-OpenProject-Key` header and default `127.0.0.1:8000` bind.
 - The README quickstart was validated on 2026-03-22 against a clean ephemeral `.[http]` install using `openproject-mcp http`.
+- The quickstart installs from GitHub or from a local clone. This project is not published on PyPI. The `openproject-mcp` package on PyPI is an unrelated project.
 - Bump `pyproject.toml` to `version = "1.0.0"` only in the final release-prep commit, after the exact tested OpenProject version(s) are recorded below.
 - The remaining release blocker is live OpenProject validation from a real instance so the exact tested OpenProject version(s) can be published truthfully.
 

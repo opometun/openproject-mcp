@@ -20,7 +20,7 @@ def pytest_collection_modifyitems(config, items):
     if _HTTP_AVAILABLE:
         return  # all tests can run
     skip_http = pytest.mark.skip(
-        reason="HTTP extra not installed: pip install 'openproject-mcp[http]'"
+        reason="HTTP extra not installed: pip install -e '.[http]'"
     )
     for item in items:
         # Only skip tests in test_http_* files, not tests that merely mention "http"

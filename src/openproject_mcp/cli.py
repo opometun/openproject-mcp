@@ -111,7 +111,9 @@ def main(argv: Optional[list[str]] = None) -> None:
         except ImportError:
             raise SystemExit(  # noqa: B904
                 "HTTP transport requires extra dependencies.\n"
-                "Install with: pip install 'openproject-mcp[http]'"
+                "Install with: pip install 'openproject-mcp[http] @ "
+                "git+https://github.com/opometun/openproject-mcp.git'\n"
+                "From a clone: pip install -e '.[http]'"
             )
         run_http(cfg.host, cfg.port)
     else:  # pragma: no cover - argparse enforces choices

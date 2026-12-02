@@ -44,11 +44,27 @@ For 1.0 migrations:
 
 ## Quickstart
 
+Not published on PyPI. The `openproject-mcp` package on PyPI is an unrelated project.
+
 Install the HTTP transport, set the OpenProject base URL in the environment, start the server with the CLI, and send requests with `X-OpenProject-Key`.
 
-```bash
-pip install "openproject-mcp[http]"
+Install directly from GitHub:
 
+```bash
+pip install "openproject-mcp[http] @ git+https://github.com/opometun/openproject-mcp.git"
+```
+
+Or install from a clone (for development):
+
+```bash
+git clone https://github.com/opometun/openproject-mcp.git
+cd openproject-mcp
+pip install -e ".[http]"
+```
+
+Then start the server:
+
+```bash
 export OPENPROJECT_BASE_URL="https://your-op.example.com"
 openproject-mcp http
 ```

@@ -9,7 +9,9 @@ def run_http(host: str | None = None, port: int | None = None) -> None:
     except ImportError as exc:
         raise RuntimeError(
             "HTTP transport requires extra dependencies. "
-            "Install with: pip install 'openproject-mcp[http]'"
+            "Install with: pip install 'openproject-mcp[http] @ "
+            "git+https://github.com/opometun/openproject-mcp.git'. "
+            "From a clone: pip install -e '.[http]'"
         ) from exc
 
     from .app import build_http_app
